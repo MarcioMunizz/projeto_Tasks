@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container"> 
+        <h1>contador de tasks do Marcio </h1>
+            
+        <!--criação dos numeros das tasks que começa em 0-->
+        <div class="display">
+             <span id="numero-tasks">0</span>
+        </div>
+
+       <!--entrada para descrever nova tasks --> 
+        <div class="entrada-tarefa">
+            <input type="text" id="nova-tarefa" placeholder="Qual a task de hoje?">
+            <button id="btn-adicionar" class="btn-padrao">Adicionar</button>
+        </div>
+
+        <ul id="lista-tarefas"></ul>
+
+        <div class="botoes">
+            <button id="btn-resetar">Zerar Contador e Lista</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

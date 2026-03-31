@@ -1,0 +1,110 @@
+/* Estilos para o campo de digitar a tarefa */
+.entrada-tarefa {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#nova-tarefa {
+    padding: 10px;
+    font-size: 16px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-padrao {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn-padrao:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para a lista de tarefas */
+#lista-tarefas {
+    list-style-type: none; /* Tira as bolinhas padrão da lista */
+    padding: 0;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.tarefa-item {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #007bff;
+    transition: all 0.3s;
+}
+
+.btn-concluir {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 12px;
+    font-size: 14px;
+    margin: 0;
+}
+
+.btn-concluir:hover {
+    background-color: #218838;
+}
+
+/*  Classe que será adicionada via JavaScript quando concluir */
+.concluida {
+    text-decoration: line-through;
+    color: #a0a0a0;
+    border-left: 5px solid #28a745;
+    background-color: #e9ecef;
+}
+
+.concluida .btn-concluir {
+    display: none; /* Esconde o botão de concluir depois que já foi clicado */
+}
+
+.display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 35px auto;
+
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    width: 130px;
+    height: 130px;
+    border-radius: 50%; /* Transforma o quadrado em círculo */
+    
+    /* Sombra suave para dar sensação de profundidade */
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.3);
+}
+
+#numero-tasks{
+    font-size: 60px;
+    font-weight: bold;
+    color:#f9f9f9
+}
+
+h1 {
+    color: #2c3e50; 
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    letter-spacing: -0.5px; /* Deixa as letras levemente mais juntas */
+}
+
+#btn-resetar{
+    background-color: transparent;
+    color:red;
+    border: 2px solid #dc3545;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
